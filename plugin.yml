@@ -1,0 +1,18 @@
+name: NpcSpawner
+version: 1.0
+main: me.npcspawner.npcspawner.NpcSpawnerPlugin
+api-version: 1.13
+author: souseal
+commands:
+  spawnmob:
+    description: Spawn static NPC
+    usage: /spawnmob <mob> <flag> [name]
+    permission: npcspawner.admin
+  mobeditar:
+    description: Edit an NPC
+    usage: /mobedit <flag>
+    permission: npcspawner.admin
+  permissions:
+    npcspawner.admin:
+      description: Permission to administrate NPCs
+      default: op

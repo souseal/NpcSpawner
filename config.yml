@@ -1,0 +1,10 @@
+prefix: "&8[&aNpcSpawner&8] &r"
+messages:
+  no_permission: "Sem permissao"
+  flag_exists: "A flag ja esta em uso"
+  flag_not_found: "Flag nao encontrada"
+  mob_spawned: "Mob spawnado"
+  invalid_mob: "Mob invalido"
+  ui_opened: "Abrindo editor de npc"
+  usage_spawn: "Uso /spawnmob <mob> <flag> [nome]"
+  usage_edit: "Uso /mobedit <flag>"
